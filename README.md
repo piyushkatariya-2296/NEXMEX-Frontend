@@ -349,4 +349,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Built with ❤️ using Next.js and React**
 
-For backend repository, visit: [NEXMEX Backend](https://github.com/piyushkatariya-2296/NEXMEX-Backend)
+For backend repository, visit: [NEXMEX Backend](https://github.com/aniruddhsinh16/NEXMEXBackend)
