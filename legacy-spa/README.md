@@ -18,24 +18,62 @@ The legacy SPA provides a traditional React-based interface for asset management
 ```
 legacy-spa/
 ├── public/
-│   ├── index.html          # HTML template
-│   ├── manifest.json       # PWA manifest
-│   └── favicon.ico         # App icon
+│   ├── index.html              # HTML template
+│   ├── manifest.json           # PWA manifest
+│   └── favicon.ico             # App icon
 │
 ├── src/
-│   ├── pages/              # Page components
-│   │   ├── Dashboard.js    # Dashboard page
-│   │   ├── Assets.js       # Assets management
-│   │   ├── Maintenance.js  # Maintenance tracking
-│   │   └── Reports.js      # Reports & analytics
+│   ├── pages/                  # Page components
+│   │   ├── Dashboard.js        # Dashboard page
+│   │   ├── Assets.js           # Assets management
+│   │   ├── Maintenance.js      # Maintenance tracking
+│   │   └── Reports.js          # Reports & analytics
 │   │
-│   ├── App.js              # Main app component
-│   ├── App.css             # Global styles
-│   ├── index.js            # Entry point
-│   └── index.css           # Base styles
+│   ├── components/             # Reusable UI components
+│   │   ├── Button.js           # Button component
+│   │   ├── Button.css
+│   │   ├── Card.js             # Card component
+│   │   ├── Card.css
+│   │   ├── Input.js            # Input component
+│   │   ├── Input.css
+│   │   ├── Modal.js            # Modal component
+│   │   └── Modal.css
+│   │
+│   ├── services/               # API services
+│   │   ├── api.js              # Axios instance
+│   │   ├── assetService.js     # Asset API calls
+│   │   └── authService.js      # Authentication API
+│   │
+│   ├── hooks/                  # Custom React hooks
+│   │   ├── useAssets.js        # Assets data hook
+│   │   └── useAuth.js          # Authentication hook
+│   │
+│   ├── context/                # React Context
+│   │   └── AuthContext.js      # Auth context provider
+│   │
+│   ├── utils/                  # Utility functions
+│   │   ├── formatters.js       # Date, number formatters
+│   │   └── validators.js       # Form validation
+│   │
+│   ├── constants/              # App constants
+│   │   └── index.js            # Constants & enums
+│   │
+│   ├── assets/                 # Static assets
+│   │   ├── images/             # Image files
+│   │   └── icons/              # Icon files
+│   │
+│   ├── tests/                  # Test files
+│   │   └── App.test.js         # App component tests
+│   │
+│   ├── App.js                  # Main app component
+│   ├── App.css                 # Global styles
+│   ├── index.js                # Entry point
+│   └── index.css               # Base styles
 │
-├── package.json            # Dependencies
-└── README.md              # This file
+├── .env.example                # Environment template
+├── .gitignore                  # Git ignore rules
+├── package.json                # Dependencies
+└── README.md                   # This file
 ```
 
 ## 🚀 Getting Started
